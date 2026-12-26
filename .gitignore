@@ -1,0 +1,15 @@
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local state and build output
+*.log
+*.sqlite3
+node_modules/
+__pycache__/
+dist/
+build/
+.DS_Store
